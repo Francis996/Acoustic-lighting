@@ -202,6 +202,7 @@ export default function Page() {
               <p>The simplest comparison is a hard room wearing a coat. Glass, metal and concrete tend to send sound back into the room. A fibrous felt surface gives some sound energy somewhere else to go. It is not a wall between rooms; it is a softer surface within the same room.</p>
               <ArticleImage src="/assets/img/linear/ko-xym-0090-closeup-grey-hq.jpeg" alt="Close-up of a grey PET felt acoustic light showing its fibrous surface, cut edge and integrated LED" width="1670" height="942" caption="A close view makes surface texture, edge quality and the relationship between the felt body and light source easier to judge." />
               <p>A finished acoustic pendant must still be reviewed as a complete product. The felt body, LED module, driver, diffuser, suspension, canopy, access for service and packing protection all affect whether the fixture succeeds on site. The companion <a href="/blog/led-acoustic-pendant-light-specification-guide">LED specification guide</a> covers the lighting side of that decision.</p>
+              <p>Considering a cloth shade for the same room? Our <a href="/blog/pet-felt-pendant-light-vs-fabric-pendant-light">PET felt vs fabric pendant comparison</a> shows which samples and test data to compare.</p>
             </section>
 
             <section className="article-section reveal">

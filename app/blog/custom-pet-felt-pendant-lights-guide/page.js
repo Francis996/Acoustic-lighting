@@ -181,6 +181,7 @@ export default function Page() {
           <ArticleImage src="/assets/img/linear/type-a-felt-colors.webp" alt="Physical PET felt swatches arranged in rows of neutral, warm, blue and green colors" caption="A color card helps narrow the choice. Approve the actual felt series and a physical swatch under the room's planned light before production." width="1156" height="727" />
           <ol className="article-list"><li>Choose an available series or send a physical target.</li><li>View real swatches beside the furniture, ceiling finish and intended light color.</li><li>Approve a finished sample when the felt is folded, layered or visible from both sides.</li><li>Record acceptable variation and keep an identified reference for repeat orders.</li></ol>
           <p>A Pantone, RAL or screen color is a useful target, but it cannot guarantee an identical appearance on textured PET felt. If a new material color is needed, ask about matching rounds, material minimum, extra cost and timing. See our <a href="/blog/pet-felt-acoustic-material-lighting-guide">PET felt material guide</a> for construction and finish checks.</p>
+          <p>If a fabric finish is also on the shortlist, <a href="/blog/pet-felt-pendant-light-vs-fabric-pendant-light">compare the two shade constructions</a> before approving their colors.</p>
         </section>
 
         <section className="article-section reveal"><h2>Shape and size changes affect the whole object</h2>
